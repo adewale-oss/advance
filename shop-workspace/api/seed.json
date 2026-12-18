@@ -1,0 +1,5 @@
+[
+  {"model": "orders.order", "pk": 1, "fields": {"customer": "Test Customer A", "total": "40.00"}},
+  {"model": "orders.order", "pk": 2, "fields": {"customer": "Test Customer B", "total": "250.00"}},
+  {"model": "orders.order", "pk": 3, "fields": {"customer": "Test Customer C", "total": "95.50"}}
+]

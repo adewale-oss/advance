@@ -1,0 +1,648 @@
+[
+ {
+  "model": "properties.lease",
+  "pk": 1,
+  "fields": {
+   "tenant": "Adaeze Okafor",
+   "unit": "A1",
+   "monthly_rent": "350000",
+   "start_date": "2026-01-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 2,
+  "fields": {
+   "tenant": "Bola Adeyemi",
+   "unit": "A2",
+   "monthly_rent": "280000",
+   "start_date": "2026-03-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 3,
+  "fields": {
+   "tenant": "Chidi Nwosu",
+   "unit": "B1",
+   "monthly_rent": "420000",
+   "start_date": "2025-11-01",
+   "end_date": "2026-10-31"
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 4,
+  "fields": {
+   "tenant": "Damilola Bello",
+   "unit": "B2",
+   "monthly_rent": "300000",
+   "start_date": "2026-06-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 5,
+  "fields": {
+   "tenant": "Efe Omoregie",
+   "unit": "C1",
+   "monthly_rent": "250000",
+   "start_date": "2026-02-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 6,
+  "fields": {
+   "tenant": "Fatima Sani",
+   "unit": "C2",
+   "monthly_rent": "380000",
+   "start_date": "2026-09-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 7,
+  "fields": {
+   "tenant": "Gbenga Afolabi",
+   "unit": "D1",
+   "monthly_rent": "320000",
+   "start_date": "2026-04-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.lease",
+  "pk": 8,
+  "fields": {
+   "tenant": "Halima Musa",
+   "unit": "D2",
+   "monthly_rent": "275000",
+   "start_date": "2026-07-01",
+   "end_date": null
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 1,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-01-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 2,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-02-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 3,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-03-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 4,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-04-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 5,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-05-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 6,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-06-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 7,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-07-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 8,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-08-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 9,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-09-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 10,
+  "fields": {
+   "lease": 1,
+   "paid_on": "2026-10-03",
+   "amount": "350000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 11,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-03-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 12,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-04-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 13,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-05-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 14,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-06-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 15,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-07-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 16,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-08-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 17,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-09-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 18,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-10-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 19,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-11-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 20,
+  "fields": {
+   "lease": 2,
+   "paid_on": "2026-12-03",
+   "amount": "280000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 21,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2025-11-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 22,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2025-12-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 23,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-01-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 24,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-02-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 25,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-03-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 26,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-04-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 27,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-05-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 28,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-06-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 29,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-07-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 30,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-08-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 31,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-09-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 32,
+  "fields": {
+   "lease": 3,
+   "paid_on": "2026-10-03",
+   "amount": "420000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 33,
+  "fields": {
+   "lease": 4,
+   "paid_on": "2026-06-03",
+   "amount": "300000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 34,
+  "fields": {
+   "lease": 4,
+   "paid_on": "2026-07-03",
+   "amount": "300000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 35,
+  "fields": {
+   "lease": 4,
+   "paid_on": "2026-08-03",
+   "amount": "300000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 36,
+  "fields": {
+   "lease": 4,
+   "paid_on": "2026-09-03",
+   "amount": "300000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 37,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-02-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 38,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-03-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 39,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-04-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 40,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-05-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 41,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-06-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 42,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-07-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 43,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-08-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 44,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-09-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 45,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-10-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 46,
+  "fields": {
+   "lease": 5,
+   "paid_on": "2026-11-03",
+   "amount": "250000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 47,
+  "fields": {
+   "lease": 6,
+   "paid_on": "2026-09-03",
+   "amount": "380000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 48,
+  "fields": {
+   "lease": 6,
+   "paid_on": "2026-10-03",
+   "amount": "380000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 49,
+  "fields": {
+   "lease": 6,
+   "paid_on": "2026-11-03",
+   "amount": "380000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 50,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-04-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 51,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-05-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 52,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-06-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 53,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-07-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 54,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-08-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 55,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-09-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 56,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-10-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 57,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-11-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 58,
+  "fields": {
+   "lease": 7,
+   "paid_on": "2026-12-03",
+   "amount": "320000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 59,
+  "fields": {
+   "lease": 8,
+   "paid_on": "2026-07-03",
+   "amount": "275000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 60,
+  "fields": {
+   "lease": 8,
+   "paid_on": "2026-08-03",
+   "amount": "275000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 61,
+  "fields": {
+   "lease": 8,
+   "paid_on": "2026-10-03",
+   "amount": "275000"
+  }
+ },
+ {
+  "model": "properties.payment",
+  "pk": 62,
+  "fields": {
+   "lease": 8,
+   "paid_on": "2026-11-03",
+   "amount": "275000"
+  }
+ }
+]
